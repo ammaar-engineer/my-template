@@ -1,4 +1,4 @@
-# Template duren
+# Template test
 test for omp github app
 
 [[_TOC_]]
