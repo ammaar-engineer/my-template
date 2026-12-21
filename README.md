@@ -2,7 +2,7 @@
 test for omp github app
 
 - [x] Completed task
-- [~] Inapplicable task
+- [ ] Inapplicable task
 - [ ] Incomplete task
 
 [[_TOC_]]
