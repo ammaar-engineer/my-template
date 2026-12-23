@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="Ammaar — Hobbyist Developers" width="100%" />
+  <img src="./assets/hero.svg" alt="Ammaar — Hobbyist Developer" width="100%" />
 </div>
 
 <p align="center">
-  <em>16-years-old interested in tech — learning efficiently, shipping ideas oftenly, and collaborating with developers</em>
+  <em>16-years-old interested in techs — learning efficiently, shipping ideas oftenly, and collaborating with developers</em>
 </p>
 
 
@@ -31,7 +31,7 @@
   <img src="./assets/divider.svg" alt="" width="100%" />
 </div>
 
-### Techs Stack
+### Techs Stacks
 
 <div align="center">
   <img src="./assets/tech-stack.svg" alt="Tech stack: JavaScript, TypeScript, React, Next.js, Node.js, Express, NestJS, Tailwind CSS, HTML, CSS, MySQL, MongoDB, Git, Bash, Linux, Docker, Figma, Neovim, VS Code" width="100%" />
